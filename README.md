@@ -28,11 +28,11 @@ src="https://img.shields.io/twitch/status/your_twitch_username?logo=twitchsx&sty
 
 ### ⭐ Recent Stars
 
+- [KnugiHK/libaacs-libbdplus-windows](https://github.com/KnugiHK/libaacs-libbdplus-windows) - Prebuilt Windows libraries of libaacs &amp; libbdplus
 - [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) - LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.
 - [storytold/photocraft](https://github.com/storytold/photocraft) - PhotoCraft: An open-source photo editor written from scratch in pure Rust
 - [arutar/FrankenDriver](https://github.com/arutar/FrankenDriver) - FrankenDriver. Frankenstein Driver. Drivers for video cards RTX 30XXm, RTX 40XXm from aliexpress. Driver for RTX 40XXm, RTX 30XXm, RTX 20XX from aliexpress. Driver for graphics cards with a laptop chip.
 - [MagicStuffCL/DnsblockListPS4PS5_Adguardhome](https://github.com/MagicStuffCL/DnsblockListPS4PS5_Adguardhome) - DNS block list for ps4 and ps5, block telemetry and updates from sony
-- [RobThePCGuy/BlueStacks-Root-GUI](https://github.com/RobThePCGuy/BlueStacks-Root-GUI) - A python application to toggle root access and enable read/write (R/W) permissions for your BlueStacks instances.
 ### 📫 How to reach me:
   - Youtube   : <https://youtube.com/c/your_youtube_channel>
   - Twitch    : <https://twitch.tv/your_twitch_username>
